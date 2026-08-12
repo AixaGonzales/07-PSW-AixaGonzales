@@ -5,7 +5,7 @@ public class Main {
         Estudiante estudiante = new Estudiante();
 
         // Caso 1: Probar calcularPromedio
-        double promedio = estudiante.calcularPromedio(4, 4, 16);
+        double promedio = estudiante.calcularPromedio(10, 18, 03);
         System.out.println("Promedio: " + promedio);
 
         // Caso 4: Probar estaAprobado
